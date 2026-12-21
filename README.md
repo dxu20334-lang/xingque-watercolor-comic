@@ -26,3 +26,11 @@
 **局部修图。** 附上旧图，指出要改的位置并给出准确文字。例如：“只改右下角招牌，把‘星阕’改成‘星阙’，保留招牌的木纹和旁边的角色。”导出后放大核对实际字形。
 
 如果还在想故事，可以先要求“只给中文分镜和出图提示词”。完整的创作与校对步骤见 [SKILL.md](SKILL.md)。
+
+## 星阙公众号｜三套漫画风格
+
+另有独立技能 [`xingque-wechat-comic`](skills/xingque-wechat-comic/SKILL.md)，包括 **B 橘猫粗蜡笔 × 奶油粉彩、C 雨天水彩、D 烟紫彩铅**。安装时只复制仓库的 `skills/xingque-wechat-comic/` 到 `.agents/skills/`，然后输入：
+
+> 用 $xingque-wechat-comic，沿用 B 橘猫奶油粉彩，按定稿先做公众号图 1。
+
+本仓库原有水獭与白鹅技能仍独立使用。
